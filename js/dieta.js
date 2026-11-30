@@ -4,7 +4,7 @@ const dieta = {
     titulo: "Cutting Bloco 1",
     vigencia: "03/11/2026 → 22/11/2026",
   },
-  alvos: { kcal: 2589, carb: 330, prot: 173, fat: 64 }, // Atualize com os valores corretos
+  alvos: { kcal: 2452, carb: 302, prot: 168, fat: 64 },
   refeicoes: [
     {
       titulo: "Refeição 1",
@@ -18,19 +18,19 @@ const dieta = {
     {
       titulo: "Refeição 2",
       hora: "14h",
-      desc: "170g filé de peito cru + 100g espaguete massa com ovos peso cru",
-      kcal: 531,
-      carb: 69,
-      prot: 52,
-      fat: 6,
+      desc: "170g filé de peito cru + 70g espaguete massa com ovos peso cru + 100g batata inglesa crua",
+      kcal: 495,
+      carb: 63,
+      prot: 50,
+      fat: 5,
     },
     {
       titulo: "Refeição 3",
       hora: "18h",
-      desc: "170g filé de peito cru + 1 banana + 50g espaguete massa com ovos peso cru + 200g batata inglesa crua",
-      kcal: 574,
-      carb: 83,
-      prot: 50,
+      desc: "170g filé de peito cru + 1 banana + 40g espaguete massa com ovos peso cru + 100g batata inglesa crua",
+      kcal: 473,
+      carb: 61,
+      prot: 47,
       fat: 5,
     },
     {
