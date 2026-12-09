@@ -1,6 +1,6 @@
 // No topo do arquivo principal, importe o auth e as funções necessárias
 import { auth } from "./firebase-config.js"; // Ajuste o caminho se necessário
-import { renderizarDieta, renderizarCabecalhoDieta } from "./dieta.js";
+import { atualizarVisualizacaoDieta } from "./dieta.js";
 import {
   signInWithEmailAndPassword,
   onAuthStateChanged,
@@ -401,8 +401,7 @@ async function handleFormSubmit(e) {
 
 document.addEventListener("DOMContentLoaded", () => {
   renderizarFichas(); // Renderiza as fichas assim que o DOM estiver pronto
-  renderizarCabecalhoDieta(); // Renderiza o cabeçalho da dieta assim que o DOM estiver pronto
-  renderizarDieta(); // Renderiza a dieta assim que o DOM estiver pronto
+  atualizarVisualizacaoDieta(); // Renderiza seletor do ciclo de carbo, cabeçalho e refeições
   definirDataHoje();
 
   // Força a leitura da URL inicial para abrir a aba correta quando o site carrega
